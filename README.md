@@ -104,6 +104,26 @@ germany-automotive-market-analytic/
 ├── streamlit_app.py
 └── README.md
 ```
+## Project Screenshots
+
+The screenshots folder contains the ZIP archive with screenshots of the completed Snowflake Streamlit dashboard.
+
+These screenshots demonstrate:
+- Dashboard overview and key performance indicators
+- Manufacturer analysis
+- Fuel type and transmission analysis
+- Vehicle price distribution
+
+## Project Workflow
+
+1. Downloaded the German used-car dataset from Kaggle.
+2. Loaded the raw dataset into Snowflake.
+3. Cleaned and processed the data using Snowpark Python.
+4. Stored the cleaned data in the CLEANED_CARS table.
+5. Performed analytical queries using SQL.
+6. Explored the cleaned dataset using a Snowflake notebook.
+7. Developed an interactive dashboard using Streamlit in Snowflake.
+
 
 ## 💡 Key Learning Outcomes
 
