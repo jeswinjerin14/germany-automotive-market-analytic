@@ -36,6 +36,28 @@ The dataset includes vehicle information such as:
 - Manufacturing year
 - Horsepower
 
+  
+## Data Source
+
+**Dataset:** Germany Cars Dataset
+
+**Creator:** Ander (Kaggle)
+
+**Source:** Kaggle – Germany Cars Dataset
+
+**Dataset URL:** https://www.kaggle.com/datasets/ander289386/cars-germany
+
+**Original data source:** AutoScout24
+
+The dataset contains information about new and used cars listed in the German automotive market. It includes vehicle attributes such as manufacturer, model, mileage, fuel type, transmission, price, horsepower and year.
+
+The dataset was downloaded from Kaggle in CSV format and uploaded into Snowflake for structured ingestion, cleaning and analysis.
+
+**Data processing:**
+- Raw records loaded into `RAW_CARS`: 46,405
+- Processed records stored in `CLEANED_CARS`: 44,265
+
+
 ## ⚙️ Project Workflow
 
 1. **Data Ingestion:** Load raw automotive data into Snowflake.
@@ -137,7 +159,7 @@ These screenshots demonstrate:
 
 ## 👨‍💻 Author
 
-**Jeswin Jerin**
+**Jeswin Mathew Jerin**
 
 Master's Student in Business Analytics & Data Science
 
